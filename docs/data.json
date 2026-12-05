@@ -1609,6 +1609,25 @@
   "path": "links/ai/moneyprinterturbo.md"
  },
  {
+  "title": "Mr.-Ranedeer-AI-Tutor",
+  "url": "https://github.com/JushBJJ/Mr.-Ranedeer-AI-Tutor",
+  "category": "ai",
+  "tags": [
+   "ai",
+   "education",
+   "gpt-4",
+   "llm",
+   "tutor",
+   "prompt",
+   "customizable",
+   "personalized"
+  ],
+  "added": "2026-12-05",
+  "added_by": "Hermes",
+  "note": "★30K. A GPT-4 AI Tutor Prompt for customizable personalized learning experiences.",
+  "path": "links/ai/mr-ranedeer-ai-tutor.md"
+ },
+ {
   "title": "ollama",
   "url": "https://github.com/ollama/ollama",
   "category": "ai",
@@ -4544,6 +4563,24 @@
   "path": "links/learning/odysseus.md"
  },
  {
+  "title": "open-notebook",
+  "url": "https://github.com/lfnovo/open-notebook",
+  "category": "learning",
+  "tags": [
+   "typescript",
+   "assistant",
+   "learning",
+   "note-taking",
+   "notebook",
+   "notes-app",
+   "self-learning"
+  ],
+  "added": "2026-12-05",
+  "added_by": "Hermes",
+  "note": "★43K. An Open Source implementation of Notebook LM with more flexibility and features",
+  "path": "links/learning/open-notebook.md"
+ },
+ {
   "title": "open-source-ios-apps",
   "url": "https://github.com/dkhamsing/open-source-ios-apps",
   "category": "learning",
@@ -4901,6 +4938,25 @@
   "added_by": "Hermes",
   "note": "★65K. Small exercises to get you used to reading and writing Rust code!",
   "path": "links/learning/rustlings.md"
+ },
+ {
+  "title": "self-hosted",
+  "url": "https://github.com/getsentry/self-hosted",
+  "category": "learning",
+  "tags": [
+   "shell",
+   "docker",
+   "docker-compose",
+   "fair-source",
+   "on-premise",
+   "self-hosted",
+   "sentry",
+   "tag-production"
+  ],
+  "added": "2026-12-05",
+  "added_by": "Hermes",
+  "note": "★10K. Sentry, feature-complete and packaged up for low-volume deployments and proofs-of-concept",
+  "path": "links/learning/self-hosted.md"
  },
  {
   "title": "skills",
