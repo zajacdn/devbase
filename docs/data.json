@@ -3881,6 +3881,23 @@
   "path": "links/learning/cs-video-courses.md"
  },
  {
+  "title": "data-science",
+  "url": "https://github.com/ossu/data-science",
+  "category": "learning",
+  "tags": [
+   "path",
+   "free",
+   "self-taught",
+   "education",
+   "data",
+   "science"
+  ],
+  "added": "2026-12-20",
+  "added_by": "Hermes",
+  "note": "★23K. 📊 Path to a free self-taught education in Data Science!",
+  "path": "links/learning/data-science.md"
+ },
+ {
   "title": "Data-Science-For-Beginners",
   "url": "https://github.com/microsoft/Data-Science-For-Beginners",
   "category": "learning",
@@ -4495,6 +4512,23 @@
   "added_by": "Hermes",
   "note": "★24K. Learn Go with test-driven development",
   "path": "links/learning/learn-go-with-tests.md"
+ },
+ {
+  "title": "learn-python",
+  "url": "https://github.com/trekhleb/learn-python",
+  "category": "learning",
+  "tags": [
+   "python",
+   "learning",
+   "learning-by-doing",
+   "learning-python",
+   "programming-language",
+   "python3"
+  ],
+  "added": "2026-12-20",
+  "added_by": "Hermes",
+  "note": "★19K. 📚 Playground and cheatsheet for learning Python. Collection of Python scripts that are split by topics and contain code examples with explanations.",
+  "path": "links/learning/learn-python.md"
  },
  {
   "title": "lightcraft",
@@ -5325,6 +5359,25 @@
   "added_by": "Hermes",
   "note": "★4K. 🌎 Windows 11 Settings, Tweaks, Scripts",
   "path": "links/learning/windows11.md"
+ },
+ {
+  "title": "winget-cli",
+  "url": "https://github.com/microsoft/winget-cli",
+  "category": "learning",
+  "tags": [
+   "c++",
+   "command-line",
+   "package-manager",
+   "windows",
+   "winget",
+   "package",
+   "manager",
+   "includes"
+  ],
+  "added": "2026-12-20",
+  "added_by": "Hermes",
+  "note": "★27K. WinGet is the Windows Package Manager. This project includes a CLI (Command Line Interface), PowerShell modules, and a COM (Component Object Model) API (Application Programming Interface).",
+  "path": "links/learning/winget-cli.md"
  },
  {
   "title": "wordcraft",
