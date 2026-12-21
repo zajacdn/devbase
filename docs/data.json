@@ -491,6 +491,37 @@
   "path": "links/design/shadcn-ui.md"
  },
  {
+  "title": "simple-icons",
+  "url": "https://github.com/simple-icons/simple-icons",
+  "category": "design",
+  "tags": [
+   "javascript",
+   "brand",
+   "brand-assets",
+   "brand-colors",
+   "branding",
+   "branding-assets",
+   "brands",
+   "company-brands",
+   "design",
+   "design-assets",
+   "icon-pack",
+   "icon-packs",
+   "icons",
+   "iconset",
+   "logo",
+   "logos",
+   "svg",
+   "svg-files",
+   "svg-icons",
+   "svg-images"
+  ],
+  "added": "2026-12-21",
+  "added_by": "Hermes",
+  "note": "★26K. SVG icons for popular brands",
+  "path": "links/design/simple-icons.md"
+ },
+ {
   "title": "SVGRepo",
   "url": "https://www.svgrepo.com",
   "category": "design",
@@ -3799,6 +3830,29 @@
   "path": "links/learning/codex-security.md"
  },
  {
+  "title": "coding-interview-university",
+  "url": "https://github.com/jwasham/coding-interview-university",
+  "category": "learning",
+  "tags": [
+   "algorithm",
+   "algorithms",
+   "coding-interview",
+   "coding-interviews",
+   "computer-science",
+   "data-structures",
+   "interview",
+   "interview-prep",
+   "interview-preparation",
+   "programming-interviews",
+   "software-engineering",
+   "study-plan"
+  ],
+  "added": "2026-12-21",
+  "added_by": "Hermes",
+  "note": "★366K. A complete computer science study plan to become a software engineer.",
+  "path": "links/learning/coding-interview-university.md"
+ },
+ {
   "title": "Compositor",
   "url": "https://github.com/robbietilton/Compositor",
   "category": "learning",
@@ -5313,6 +5367,30 @@
   "added_by": "Hermes",
   "note": "★91K. Explain complex systems using visuals and simple terms. Help you prepare for system design interviews.",
   "path": "links/learning/system-design-101.md"
+ },
+ {
+  "title": "system-design-primer",
+  "url": "https://github.com/donnemartin/system-design-primer",
+  "category": "learning",
+  "tags": [
+   "python",
+   "design",
+   "design-patterns",
+   "design-system",
+   "development",
+   "interview",
+   "interview-practice",
+   "interview-questions",
+   "programming",
+   "system",
+   "web",
+   "web-application",
+   "webapp"
+  ],
+  "added": "2026-12-21",
+  "added_by": "Hermes",
+  "note": "★381K. Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.",
+  "path": "links/learning/system-design-primer.md"
  },
  {
   "title": "uptime-kuma",
